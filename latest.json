@@ -1,6 +1,13 @@
 {
-  "version": "7.18",
-  "url": "https://github.com/iasupremaia9-jpg/leitor-documentos-downloads/releases/download/v7.18/Instalar-Leitor-7.18.exe",
-  "sha256": "df3c7e1b216ce353af77a4cc9ab16baded671ac8fc8b66c90aca1b57223ec5b2",
-  "size": 100177408
+  "size": 100178432,
+  "version": "7.19",
+  "url": "https://github.com/iasupremaia9-jpg/leitor-documentos-downloads/releases/download/v7.19/Instalar-Leitor-7.19.exe",
+  "sha256": "30cb0310d5ffd7711c4773c25d5018f2b687cdf2a90c2067f29d60082bce25e0",
+  "lightweight": {
+    "size": 295424,
+    "version": "7.19",
+    "url": "https://github.com/iasupremaia9-jpg/leitor-documentos-downloads/releases/download/v7.19/Leitor-7.19.exe",
+    "sha256": "764e9e19657fa0859ca91ef26c7bf1e7fbd361178db4fce78722b8c0f6d35355",
+    "from": "7.18"
+  }
 }
